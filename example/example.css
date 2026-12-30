@@ -1,0 +1,15 @@
+body {
+  margin: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+#editors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.cm-editor {
+  height: 20rem;
+  border: 1px solid #ccc;
+}

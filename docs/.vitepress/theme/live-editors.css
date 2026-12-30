@@ -1,0 +1,107 @@
+/* The frame around the live demos, and the colors of the editors in it. */
+
+.live-editors {
+  margin: 1.75rem 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.live-editors__stage {
+  padding: 1.25rem;
+  background: var(--vp-c-bg-soft);
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.live-editors__people {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.live-editors__person {
+  min-width: 0;
+}
+
+.live-editors .live-editors__label {
+  margin: 0 0 0.4rem;
+  color: var(--vp-c-text-2);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.live-editors__host {
+  min-height: 10rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  overflow: hidden;
+}
+
+.live-editors__host > p {
+  margin: 0;
+  padding: 0.3rem 0.8rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+  font-size: 0.8rem;
+}
+
+.live-editors__text {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.live-editors .live-editors__error {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  background: var(--vp-c-danger-soft);
+  color: var(--vp-c-danger-1);
+  font-size: 0.85rem;
+}
+
+.live-editors__code > div[class*='language-'] {
+  margin: 0;
+  border-radius: 0;
+}
+
+/* CodeMirror */
+
+.live-editors .cm-editor {
+  height: 10rem;
+  font-size: 0.8rem;
+}
+
+.live-editors .cm-gutters {
+  border-color: var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-3);
+}
+
+.live-editors .cm-content {
+  caret-color: var(--vp-c-text-1);
+}
+
+.live-editors .cm-cursor {
+  border-left-color: var(--vp-c-text-1);
+}
+
+.live-editors .cm-activeLine,
+.live-editors .cm-activeLineGutter {
+  background: var(--vp-c-default-soft);
+}
+
+.dark .live-editors .cm-editor .cm-selectionBackground {
+  background: #3a4a63 !important;
+}

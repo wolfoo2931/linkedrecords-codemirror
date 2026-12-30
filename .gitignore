@@ -1,0 +1,39 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+*.tgz
+*.tsbuildinfo
+
+# VitePress
+docs/.vitepress/cache
+docs/.vitepress/dist
+
+# Vite / Vitest
+.vite
+*.timestamp-*.mjs
+coverage
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local overrides
+*.local
+.claude/settings.local.json
+
+# Editors
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
